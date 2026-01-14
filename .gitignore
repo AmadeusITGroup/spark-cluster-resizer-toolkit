@@ -1,0 +1,52 @@
+# IntelliJ
+.idea
+
+# issue with coursier cache directory
+null/
+
+# CMake
+cmake-build-*/
+
+# File-based project format
+*.iws
+
+# IntelliJ
+out/
+
+# mpeltonen/sbt-idea plugin
+.idea_modules/
+
+# JIRA plugin
+atlassian-ide-plugin.xml
+
+# Crashlytics plugin (for Android Studio and IntelliJ)
+com_crashlytics_export_strings.xml
+crashlytics.properties
+crashlytics-build.properties
+fabric.properties
+
+### Scala ###
+*.class
+*.log
+.bsp/
+
+# Eclipse
+.cache-main
+.cache-tests
+.classpath
+.project
+.settings/
+
+# VS code
+.metals/
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Sonar
+.scannerwork/
+
+# Project
+target
+project/target
