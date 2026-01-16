@@ -5,7 +5,12 @@ inThisBuild(List(
   organization := "io.github.amadeusitgroup",
   homepage := Some(url("https://github.com/AmadeusITGroup/spark-cluster-resizer-toolkit")),
   licenses := List("Apache-2.0" -> url("http://www.apache.org/licenses/LICENSE-2.0")),
-  versionScheme := Some("semver-spec")
+  versionScheme := Some("semver-spec"),
+  developers := List(
+    Developer("kasper189", "Davide SANAPO", "davide.sanapo@amadeus.com", url("https://www.linkedin.com/in/davidesanapo")),
+    Developer("generoso", "Generoso PAGANO", "generoso.pagano@amadeus.com", url("https://www.linkedin.com/in/generoso-pagano-b4244230/")),
+    Developer("anzdani", "Daniele ANNUZZI", "daniele.annuzzi@amadeus.com", url("https://www.linkedin.com/in/danieleannuzzi/"))
+  )
 ))
 
 val commonSettings = Seq(
