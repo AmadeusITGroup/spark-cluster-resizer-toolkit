@@ -109,7 +109,7 @@ The package supports multiple authentication methods via `AuthConfig`:
 
 ### Installation
 
-Add the following dependency to your `build.sbt`:
+Add the following dependency to your `build.sbt` (change the version, using the latest release: ![GitHub Release](https://img.shields.io/github/v/release/AmadeusITGroup/spark-cluster-resizer-toolkit))
 
 ```scala
 libraryDependencies += "io.github.amadeusitgroup" %% "spark-cluster-resizer-toolkit-core"       % "0.0.1"
