@@ -12,17 +12,15 @@ import org.mockito.Mockito.{mock, verify, when}
 import org.scalatest.funsuite.AnyFunSuite
 import org.scalatest.matchers.should.Matchers
 
-
 /**
-  * End-to-end test for the full resize flow.
-  * Tests that calling resize on the Resizer triggers the Databricks API resize call
-  * with the correct parameters.
-  */
+ * End-to-end test for the full resize flow.
+ * Tests that calling resize on the Resizer triggers the Databricks API resize call
+ * with the correct parameters.
+ */
 class DatabricksResizerE2ETest extends AnyFunSuite with Matchers {
 
   val testClusterId = "e2e-cluster-123"
   val testClusterName = "e2e-test-cluster"
-
 
   // Simple test config and context for the resize strategy
   case class TestResizeConfig(targetNodes: Int) extends ResizeConfig

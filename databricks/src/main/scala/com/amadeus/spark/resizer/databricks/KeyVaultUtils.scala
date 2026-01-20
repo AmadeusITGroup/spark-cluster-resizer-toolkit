@@ -58,7 +58,12 @@ object KeyVaultUtils {
    * @throws com.azure.core.exception.HttpResponseException if authentication or access fails
    * @see [[https://docs.microsoft.com/en-us/azure/key-vault/ Azure Key Vault Documentation]]
    */
-  def getFromAzureKeyVault(credential: DefaultAzureCredential, keyVaultUrl: String, secretId: String, secretKey: String): (String, String) = {
+  def getFromAzureKeyVault(
+    credential: DefaultAzureCredential,
+    keyVaultUrl: String,
+    secretId: String,
+    secretKey: String
+  ): (String, String) = {
     val secretClient = new SecretClientBuilder()
       .vaultUrl(keyVaultUrl)
       .credential(credential)

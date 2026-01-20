@@ -11,7 +11,6 @@ import org.scalatest.matchers.should.Matchers
 
 class DatabricksResizerTest extends AnyFunSuite with Matchers {
 
-
   test("build should create Resizer with correct cluster ID from Spark config") {
     val mockSpark: SparkSession = mock(classOf[SparkSession])
     val mockRuntimeConfig: RuntimeConfig = mock(classOf[RuntimeConfig])
@@ -22,7 +21,8 @@ class DatabricksResizerTest extends AnyFunSuite with Matchers {
     val authConfig: AuthConfig = DefaultAuth(host = "https://example.databricks.com")
     val fallbackStrategy: FallbackStrategy = Ignore
     val mockConfig: ResizeConfig = mock(classOf[ResizeConfig])
-    val mockStrategy: ResizeStrategy[ResizeConfig, ResizeContext] = mock(classOf[ResizeStrategy[ResizeConfig, ResizeContext]])
+    val mockStrategy: ResizeStrategy[ResizeConfig, ResizeContext] =
+      mock(classOf[ResizeStrategy[ResizeConfig, ResizeContext]])
 
     val testClusterId = "spark-cluster-456"
     val dbxConfig = DbxClusterConfig(authConfig)

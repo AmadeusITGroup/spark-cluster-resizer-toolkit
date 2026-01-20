@@ -253,4 +253,3 @@ class ResizerTest extends AnyFunSuite with Matchers {
     callCount shouldBe 2
   }
 }
-

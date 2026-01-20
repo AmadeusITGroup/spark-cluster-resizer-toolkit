@@ -36,9 +36,10 @@ class SimpleStrategy extends ResizeStrategy[SimpleResizeConfig, SimpleResizeCont
    */
   override def decide(config: SimpleResizeConfig, context: SimpleResizeContext): ResizeDecision = {
     config.workersConf.get(context.label) match {
-      case Some(requiredWorkers) if requiredWorkers > 0 => DoResize(numWorkers = requiredWorkers, reason = s"Resizing to $requiredWorkers for job ${context.label}")
+      case Some(requiredWorkers) if requiredWorkers > 0 =>
+        DoResize(numWorkers = requiredWorkers, reason = s"Resizing to $requiredWorkers for job ${context.label}")
       case Some(invalidWorkers) => DontResize(s"Invalid required workers for label ${context.label}: $invalidWorkers")
-      case _ => DontResize(s"No resize defined label ${context.label}")
+      case _                    => DontResize(s"No resize defined label ${context.label}")
     }
   }
 }

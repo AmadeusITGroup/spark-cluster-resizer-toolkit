@@ -135,4 +135,3 @@ class BaseDatabricksApiUtilsTest extends AnyFunSuite with Matchers {
     DatabricksApiUtils shouldBe a[DatabricksApiUtilsInterface]
   }
 }
-

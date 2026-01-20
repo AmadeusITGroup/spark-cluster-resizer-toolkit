@@ -94,7 +94,8 @@ case class OAuth2Auth(clientId: String, clientSecret: String, host: String) exte
  * @param host The Azure Databricks workspace URL
  * @see [[https://docs.databricks.com/dev-tools/auth.html#azure-service-principal Azure SP Documentation]]
  */
-case class AzureServicePrincipalAuth(clientId: String, clientSecret: String, tenantId: String, host: String) extends AuthConfig
+case class AzureServicePrincipalAuth(clientId: String, clientSecret: String, tenantId: String, host: String)
+    extends AuthConfig
 
 /**
  * Authentication using Google Cloud service account credentials.
@@ -218,6 +219,3 @@ trait BaseDatabricksApiUtils extends DatabricksApiUtilsInterface {
  * Object providing Databricks API utility methods.
  */
 object DatabricksApiUtils extends BaseDatabricksApiUtils
-
-
-

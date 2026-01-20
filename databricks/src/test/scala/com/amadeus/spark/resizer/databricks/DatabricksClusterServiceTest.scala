@@ -1,6 +1,5 @@
 package com.amadeus.spark.resizer.databricks
 
-import com.amadeus.spark.resizer.core.api._
 import com.databricks.sdk.WorkspaceClient
 import com.databricks.sdk.mixin.ClustersExt
 import com.databricks.sdk.service.compute.{ClusterDetails, ResizeCluster}
@@ -14,7 +13,6 @@ class DatabricksClusterServiceTest extends AnyFunSuite with Matchers {
 
   val testClusterId = "cluster-123"
   val testClusterName = "test-cluster"
-
 
   trait TestFixture {
     val mockDbxApi: DatabricksApiUtilsInterface = mock(classOf[DatabricksApiUtilsInterface])
